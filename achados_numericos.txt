@@ -1,0 +1,22 @@
+ACHADOS NUMÉRICOS DA ANÁLISE EXPLORATÓRIA
+============================================================
+
+CORRELAÇÕES:
+  Renda × Dep. TC: r = -0.096
+  Empregos × Viagens atraídas: r = 0.822
+  Densidade × Dep. TC: r = 0.200
+  Renda × Tempo coletivo: r = -0.347
+  Automóveis p/c × Dep. TC: r = -0.227
+
+DEPENDÊNCIA TC POR QUARTIL DE RENDA:
+  Q1: dep_tc = 0.362, renda_media = R$ 3,832
+  Q2: dep_tc = 0.324, renda_media = R$ 5,013
+  Q3: dep_tc = 0.331, renda_media = R$ 6,887
+  Q4: dep_tc = 0.325, renda_media = R$ 13,553
+
+DEPENDÊNCIA TC GERAL:
+  Média: 0.336
+  Mediana: 0.334
+  DP: 0.127
+  Mín: 0.100
+  Máx: 0.623
